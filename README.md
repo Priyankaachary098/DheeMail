@@ -51,6 +51,20 @@ A full-stack web mail application built with **Django**. Registered users can se
 | `Attachment` | Files attached to an email, with size validation |
 | `Label` | User-owned labels applied to emails |
 
+## Screenshots
+
+| Login | Create Account |
+|-------|----------------|
+| ![Login](Login.png) | ![Create Account](Create%20Account.png) |
+
+| Inbox | Compose |
+|-------|---------|
+| ![Inbox](Inbox.png) | ![Compose](compose.png) |
+
+| Manage Account |
+|----------------|
+| ![Manage Account](Manage%20Account.png) |
+
 ## Project Structure
 
 ```
