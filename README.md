@@ -61,9 +61,9 @@ A full-stack web mail application built with **Django**. Registered users can se
 |-------|---------|
 | ![Inbox](Inbox.png) | ![Compose](compose.png) |
 
-| Manage Account |
-|----------------|
-| ![Manage Account](Manage%20Account.png) |
+**Manage Account**
+
+![Manage Account](Manage%20Account.png)
 
 ## Project Structure
 
